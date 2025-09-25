@@ -38,7 +38,7 @@ public class ShipCostCalculator
         else
         {
             trash = in.nextLine();
-            System.out.println("Invalid item price input: " + trash);
+            System.out.println("Invalid item price input: " + trash); //User inputs a invalid result
             System.out.println("Exiting... Run the program again.");
             System.exit(0);
         }
